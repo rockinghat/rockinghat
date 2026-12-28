@@ -263,10 +263,10 @@ h3 {
 
 .hero-mark {
   margin: 0;
-  padding: 1.4rem 1rem 0.6rem;
-  background: var(--card);
-  border: 1px solid var(--rule);
-  box-shadow: var(--shadow);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
 
 .hero-mark img {
@@ -482,8 +482,8 @@ h3 {
 
 .site-footer img {
   width: 9.2rem;
-  background: #fff;
-  padding: 0.35rem 0.45rem 0.2rem;
+  background: transparent;
+  padding: 0;
 }
 
 .footer-meta p {
@@ -511,7 +511,7 @@ h3 {
   .hero-mark {
     order: -1;
     max-width: 16.5rem;
-    padding: 0.7rem 0.6rem 0.35rem;
+    padding: 0;
   }
 
   .hero-mark img {

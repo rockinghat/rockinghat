@@ -17,9 +17,9 @@ Then open `http://localhost:8080`.
 July 2026 marks live in `assets/brand/`:
 
 - `rocking-hat-logo-dark-transparent.svg` — dark mark for the light paper background
-- `rocking-hat-logo-light.svg` — light lockup for dark backgrounds
-- `rocking-hat-logo.png` — raster lockup, used in the footer so the wordmark stays intact
-- `favicon.svg` — tab icon cropped from the dark mark
+- `rocking-hat-logo-light.svg` — transparent light lockup for the dark footer, filled with `#e6d3bc`
+- `rocking-hat-logo.png` — raster lockup used for social previews
+- `favicon.svg` — transparent tab icon cropped from the dark mark
 - `rocking-hat-mark.svg` — mark-only crop used in the header
 
 `CNAME` keeps the custom domain pointed at this GitHub Pages site.

@@ -27,10 +27,6 @@
      id="defs2">
     <style
        id="style1">
-      .cls-1 {
-        filter: url(#drop-shadow-1);
-      }
-
       .cls-2 {
         fill: #2a0f03;
         font-family: SteelworksW01-Book, SteelworksW01-Book;
@@ -42,38 +38,10 @@
         fill: #2a0f03;
       }
     </style>
-    <filter
-       id="drop-shadow-1"
-       x="257.85"
-       y="114.87"
-       width="213"
-       height="184"
-       filterUnits="userSpaceOnUse">
-      <feOffset
-         dx="4.32"
-         dy="4.32"
-         id="feOffset1" />
-      <feGaussianBlur
-         result="blur"
-         stdDeviation="2.16"
-         id="feGaussianBlur1" />
-      <feFlood
-         flood-color="#000"
-         flood-opacity=".35"
-         id="feFlood1" />
-      <feComposite
-         in2="blur"
-         operator="in"
-         id="feComposite1" />
-      <feComposite
-         in="SourceGraphic"
-         id="feComposite2" />
-    </filter>
   </defs>
   <g
      id="Logo">
     <g
-       class="cls-1"
        id="g4">
       <path
          class="cls-3"
