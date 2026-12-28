@@ -1,20 +1,29 @@
-# RockingHat
-RockingHat Ranch
+# Rocking Hat LLC
 
-![RockingHat Animated GIF](https://rockinghat.com/assets/brand/Rocking_Hat_Logo.gif)
+Static site for [rockinghat.com](https://rockinghat.com), served from the `site` branch.
 
-### Hi there 👋
-<!--
-**rockinghat/rockinghat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Making Updates
-Here are some ideas to get you started:
+Rocking Hat LLC is based in Bondurant, Wyoming. The public site covers practical AI consulting, structured knowledge vaults, regional apps, and the shop's older hands-on work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Local preview
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://localhost:8080`.
+
+## Brand
+
+July 2026 marks live in `assets/brand/`:
+
+- `rocking-hat-logo-dark-transparent.svg` — dark mark for the light paper background
+- `rocking-hat-logo-light.svg` — light lockup for dark backgrounds
+- `rocking-hat-logo.png` — raster lockup, used in the footer so the wordmark stays intact
+- `favicon.svg` — tab icon cropped from the dark mark
+- `rocking-hat-mark.svg` — mark-only crop used in the header
+
+`CNAME` keeps the custom domain pointed at this GitHub Pages site.
+
+## Contact
+
+Public contact on the draft site is the existing X profile. Do not add email addresses, phone numbers, or street addresses to this repository.
