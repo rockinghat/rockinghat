@@ -212,8 +212,7 @@ h3 {
 .card p,
 .project-card p,
 .roots-list p,
-.contact-grid p,
-.placeholder-note p {
+.contact-grid p {
   color: var(--ink-soft);
 }
 
@@ -312,8 +311,7 @@ h3 {
 }
 
 .card,
-.project-card,
-.placeholder-note {
+.project-card {
   background: var(--card);
   border: 1px solid var(--rule);
   box-shadow: var(--shadow);
@@ -391,12 +389,12 @@ h3 {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 1.6rem;
 }
 
 .roots-list li {
-  padding-top: 0.9rem;
+  padding: 0.95rem 0 0.2rem;
   border-top: 2px solid var(--ink);
 }
 
@@ -416,8 +414,7 @@ h3 {
   color: var(--cream);
 }
 
-.section-contact p,
-.section-contact .placeholder-note p {
+.section-contact p {
   color: #e6d3bc;
 }
 
@@ -428,39 +425,46 @@ h3 {
   align-items: start;
 }
 
-.contact-x {
-  margin: 1.4rem 0 0;
-}
-
-.section-contact .btn-primary {
-  background: var(--cream);
-  border-color: var(--cream);
-  color: var(--dark);
-}
-
-.section-contact .btn-primary:hover {
-  background: #fff4e4;
-  border-color: #fff4e4;
-  color: var(--dark);
-}
-
-.placeholder-note {
-  padding: 1.2rem 1.2rem 1.3rem;
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   background: #2f1b12;
-  border-color: #6a4a38;
+  border: 1px solid #6a4a38;
 }
 
-.placeholder-label {
-  margin: 0 0 0.55rem;
-  color: #e0b48a !important;
+.contact-list li {
+  display: grid;
+  grid-template-columns: 5.2rem 1fr;
+  gap: 0.8rem;
+  align-items: baseline;
+  padding: 0.95rem 1.15rem;
+  border-top: 1px solid #6a4a38;
+}
+
+.contact-list li:first-child {
+  border-top: 0;
+}
+
+.contact-list span {
+  color: #e0b48a;
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
-.placeholder-note h3 {
-  font-size: 1.2rem;
+.contact-list a {
+  color: var(--cream);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-list a:hover {
+  color: #fff4e4;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .site-footer {

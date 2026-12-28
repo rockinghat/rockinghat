@@ -26,4 +26,4 @@ July 2026 marks live in `assets/brand/`:
 
 ## Contact
 
-Public contact on the draft site is the existing X profile. Do not add email addresses, phone numbers, or street addresses to this repository.
+Public contact is `info@rockinghat.com`, `(307) 200-5370`, and the existing X profile. Do not add a street address or a personal email to this repository.
