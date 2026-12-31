@@ -14,5 +14,9 @@
       "pattern": "rockinghat.com",
       "custom_domain": true
     }
-  ]
+  ],
+  // Workers Builds runs `npx wrangler preview` on non-production branches.
+  // Preview settings can stay empty: assets, compatibility date, and the
+  // production custom domain remain top-level and are not copied here.
+  "previews": {}
 }
