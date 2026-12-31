@@ -1,0 +1,18 @@
+{
+  // Cloudflare Workers Static Assets config for Workers Builds on the site branch.
+  // Build command: mkdir -p public && cp index.html public/ && cp -r assets public/
+  // Deploy command: npx wrangler deploy
+  "name": "rockinghat-site",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./public"
+  },
+  // Keep the live apex domain attached. www.rockinghat.com is handled by
+  // the separate rockinghat-www-redirect Worker and must not be added here.
+  "routes": [
+    {
+      "pattern": "rockinghat.com",
+      "custom_domain": true
+    }
+  ]
+}
