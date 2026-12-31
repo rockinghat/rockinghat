@@ -19,3 +19,6 @@
 
 # Go workspace file
 go.work
+
+# Cloudflare Workers static assets build output
+public/
